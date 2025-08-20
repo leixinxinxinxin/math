@@ -1,0 +1,4 @@
+data/.siyuan/filesys_status_check/
+temp/pandoc/bin/pandoc.exe
+*.db
+*.sqlite
