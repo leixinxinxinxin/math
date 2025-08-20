@@ -5,6 +5,7 @@
 /.siyuan/temp/
 /.siyuan/backup/  # 如果你使用其他备份方式，可以保留这个目录
 /.siyuan/logs/
+temp/
 
 # 排除 IDE 和编辑器文件
 .vscode/
