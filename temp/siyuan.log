@@ -3616,3 +3616,5 @@ E 2025/08/20 09:50:39 updater.go:239: get announcement failed: Get "https://siyu
 E 2025/08/20 09:51:39 cloud_service.go:541: get community user failed: Post "https://siyuan-sync.b3logfile.com/apis/siyuan/user": dial tcp: lookup siyuan-sync.b3logfile.com: no such host
 E 2025/08/20 09:52:39 rhy.go:50: get version info failed: Get "https://siyuan-sync.b3logfile.com/apis/siyuan/version?ver=3.2.1": dial tcp: lookup siyuan-sync.b3logfile.com: no such host
 E 2025/08/20 09:52:42 rhy.go:50: get version info failed: Get "https://siyuan-sync.b3logfile.com/apis/siyuan/version?ver=3.2.1": dial tcp: lookup siyuan-sync.b3logfile.com: no such host
+I 2025/08/20 11:49:36 box.go:77: auto stat [trees=197, blocks=6027, dataSize=321.58 MB, assetsSize=200.79 MB]
+I 2025/08/20 11:49:36 disk.go:33: disk usage [total=403.67 GB, used=134 GB, free=269.67 GB]
