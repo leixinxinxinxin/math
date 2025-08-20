@@ -1,0 +1,47 @@
+[
+	{
+		"name": "sy-docs-flow",
+		"displayName": "文档流",
+		"enabled": true,
+		"incompatible": false,
+		"js": "",
+		"css": "",
+		"i18n": null
+	},
+	{
+		"name": "siyuan-drawio-plugin",
+		"displayName": "思源Draw.io插件",
+		"enabled": true,
+		"incompatible": false,
+		"js": "",
+		"css": "",
+		"i18n": null
+	},
+	{
+		"name": "kmind-plugin",
+		"displayName": "KMind思维导图插件",
+		"enabled": true,
+		"incompatible": false,
+		"js": "",
+		"css": "",
+		"i18n": null
+	},
+	{
+		"name": "siyuan-plugin-math-enhance",
+		"displayName": "数学增强",
+		"enabled": true,
+		"incompatible": false,
+		"js": "",
+		"css": "",
+		"i18n": null
+	},
+	{
+		"name": "GIT-SYNC-PLUGIN",
+		"displayName": "GIT同步插件",
+		"enabled": true,
+		"incompatible": false,
+		"js": "",
+		"css": "",
+		"i18n": null
+	}
+]

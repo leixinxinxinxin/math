@@ -1,0 +1,155 @@
+/* ————此处修改斜杠唤出菜单和[[唤出的块引搜索面板———— */
+
+
+/* 修改提示菜单样式 */
+.protyle-hint.b3-list.b3-list--background.hint--menu>div{
+    column-count: 4;
+    column-width: 30px !important;
+    column-gap: 15px;
+    min-width: 41em !important;
+    max-height: 600px !important;
+    padding: 6px;
+    background-color: #fff5f2;
+    border-radius: 4px;
+}
+
+.protyle-hint.b3-list.b3-list--background.hint--menu{
+    border:var(--room-pink-menu-border);
+}
+
+
+/* 表情面板适配 */
+
+
+/* 部分用户导入的纯白背景的图标无法在浅色背景上看出来，加入阴影以彰显 */
+.emojis__title[data-type="1"]+.emojis__content>.emojis__item>img, .emojis__title[data-type="0"]+.emojis__content>.emojis__item>img {
+    filter: drop-shadow(0px 1px 1px black);
+}
+
+.emojis__panel{
+    background-color: white;
+    border-radius: 0.3em;
+}
+.emojis {
+    background-color: var(--room-border-color) !important;
+}
+
+.emojis__panel+.fn__flex{
+    margin-top: 0.2em;
+    gap: 5px;
+    padding: 0 0.1em 0 0.1em;
+}
+
+/* 表情面板的按钮 */
+.emojis__type{
+    background-color: #ffeded;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    border-radius: 0.3em;
+}
+.emojis__type:hover{
+    background-color: #fafafa !important;
+    font-size: 1.4em;
+}
+
+
+/* 这里是为了文档树和文档标题上设置表情图标的界面*/
+.emojis{
+    padding: 3px 0;
+}
+[data-key="dialog-emojis"] .b3-dialog__container {
+    border-radius: 0.5em;
+    border: 0px ;
+    box-shadow: 0 0 0 0.22em #f9c1c5, 0 0 0 0.28em #a3968c, var(--b3-dialog-shadow);
+    background-color: #f9c1c5;
+}
+[data-type="tab-emoji"]>.fn__hr+.fn__flex{
+    margin-bottom: 4px;
+}
+[data-type="tab-emoji"]>.fn__hr{
+    height: 4px;
+}
+
+
+
+
+
+
+
+
+/* 为按/唤出的提示菜单整体设置一个比较舒适的圆角 */
+.protyle-hint.b3-list.b3-list--background.hint--menu .b3-list-item{
+    border-radius: 3px !important;
+}
+
+
+/* 修改提示菜单中选项样式 */
+.protyle-hint.b3-list.b3-list--background.hint--menu .b3-list-item {
+    font-size: 90%;
+    border-width: 1px;
+    border-style: solid; 
+    border-color: transparent;
+    box-sizing: border-box;
+    vertical-align: middle;
+    padding: 2px 8px !important;
+    margin-bottom: 5px !important;
+    border-radius: 0px;
+    width: 100% !important;
+}
+
+
+/* 按[[唤出的hint菜单中的项目 */
+.protyle-hint.b3-list.b3-list--background .b3-list-item{
+    width: 100% !important;
+    outline: 1px solid var(--b3-theme-surface-lighter);
+    border-left: none;
+    border-radius: 0px !important;
+    background-color: #ffffff;
+    border-top: none;
+}
+
+
+
+
+.protyle-hint.b3-list.b3-list--background .b3-list-item:hover{
+    background-color:#e6f9f4;
+    color: #4374a9;
+}
+
+.protyle-hint{
+    border-radius: 0.5em;
+    padding: 0px 0;
+}
+
+.protyle-hint.b3-list.b3-list--background .b3-list-item{
+    padding: 0.4em 0.3em 0.4em 0.3em;
+}
+
+.protyle-hint.b3-list.b3-list--background .b3-list-item__text{
+    color: #450101;
+}
+
+.b3-list-item--two .b3-list-item__meta {
+    margin-left: 5px;
+    color: #3f7c95;
+}
+
+
+.protyle-hint.b3-list.b3-list--background .b3-list-item.b3-list-item--focus .b3-list-item__hinticon{
+    color: #3f7c95;
+}
+
+.protyle-hint.b3-list.b3-list--background .b3-list-item.b3-list-item--focus .b3-list-item__text{
+    color: #35a100;
+}
+
+
+.protyle-hint.b3-list.b3-list--background  mark {
+    background-color: rgb(206 239 255);
+    color: #00394b;
+}
+
+
+.b3-list--background.hint--menu.protyle-hint{
+    max-height: 720px;
+}

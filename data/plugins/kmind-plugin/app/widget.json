@@ -1,0 +1,27 @@
+{
+  "name": "Kmind",
+  "author": "suka",
+  "url": "https://github.com/suka233/siyuan-Kmind",
+  "version": "2.7.0",
+  "kmindReleaseMsg": "新增子节点镜像块，文档树导图对接思源全局搜索（初版），悬浮预览适配最新的思源接口（v3.1.20+），同时兼容旧接口",
+  "displayName": {
+    "default": "KMind",
+    "zh-CN": "KMind思维导图",
+    "en_US": "KMind Mind Map"
+  },
+    "description": {
+        "default": "KMind思维导图，节点悬浮预览思源块，自动隐藏UI与自动黑暗模式；",
+        "zh-CN": "KMind思维导图，节点悬浮预览思源块，自动隐藏UI与自动黑暗模式；",
+        "en_US": "KMind Mind Map, preview Siyuan block on node hover, auto hide UI and auto dark mode"
+    },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.md",
+    "en_US": "README_en_US.md"
+  },
+  "funding": {
+    "custom": [
+      "https://txc.qq.com/products/662653"
+    ]
+  }
+}

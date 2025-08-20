@@ -1,0 +1,34 @@
+{
+  "name": "sy-docs-flow",
+  "author": "frostime",
+  "url": "https://github.com/frostime/sy-docs-flow",
+  "version": "0.13.0",
+  "minAppVersion": "3.1.10",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "desktop",
+    "desktop-window",
+    "browser-desktop",
+    "browser-mobile",
+    "mobile"
+  ],
+  "displayName": {
+    "en_US": "Documents Flow",
+    "zh_CN": "文档流"
+  },
+  "description": {
+    "en_US": "View documents in a flow page",
+    "zh_CN": "将文档放入一个流式页面中查看"
+  },
+  "readme": {
+    "en_US": "README.md",
+    "zh_CN": "README_zh_CN.md"
+  },
+  "funding": {
+    "custom": [
+      "https://afdian.net/a/frostime"
+    ]
+  }
+}

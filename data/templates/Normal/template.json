@@ -1,0 +1,18 @@
+{
+    "name": "Normal",
+    "author": "shawnblues",
+    "url": "https://github.com/siyuan-community/template-normal",
+    "version": "1.2.3",
+    "displayName": {
+        "default": "Normal Templates",
+        "zh_CN": "Normal 模板"
+    },
+    "description": {
+        "default": "Normal Templates",
+        "zh_CN": "经典的 Normal 模板"
+    },
+    "readme": {
+        "default": "README.md",
+        "zh_CN": "README.md"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "name": "数学题目生成器",
+    "author": "YourName",
+    "version": "1.0.0",
+    "modes": ["light", "dark"]
+  }

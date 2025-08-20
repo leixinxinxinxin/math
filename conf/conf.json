@@ -1,0 +1,1492 @@
+{
+  "logLevel": "debug",
+  "appearance": {
+    "mode": 0,
+    "modeOS": false,
+    "darkThemes": [
+      {
+        "name": "midnight",
+        "label": "midnight（默认主题）"
+      },
+      {
+        "name": "Cliff Dark",
+        "label": "Cliff Dark"
+      },
+      {
+        "name": "QYL",
+        "label": "QYL"
+      },
+      {
+        "name": "Savor",
+        "label": "写味（Savor）"
+      },
+      {
+        "name": "Tsundoku",
+        "label": "積読（Tsundoku）"
+      }
+    ],
+    "lightThemes": [
+      {
+        "name": "daylight",
+        "label": "daylight（默认主题）"
+      },
+      {
+        "name": "QYL",
+        "label": "QYL"
+      },
+      {
+        "name": "Savor",
+        "label": "写味（Savor）"
+      },
+      {
+        "name": "Tsundoku",
+        "label": "積読（Tsundoku）"
+      },
+      {
+        "name": "pink-room",
+        "label": "粉色小屋（pink-room）"
+      }
+    ],
+    "themeDark": "Cliff Dark",
+    "themeLight": "Savor",
+    "themeVer": "5.8.5",
+    "icons": [
+      "ant",
+      "material"
+    ],
+    "icon": "material",
+    "iconVer": "1.34.0",
+    "codeBlockThemeLight": "github",
+    "codeBlockThemeDark": "base16/dracula",
+    "lang": "zh_CN",
+    "themeJS": true,
+    "closeButtonBehavior": 0,
+    "hideStatusBar": false
+  },
+  "langs": [
+    {
+      "label": "العربية",
+      "name": "ar_SA"
+    },
+    {
+      "label": "Deutsch",
+      "name": "de_DE"
+    },
+    {
+      "label": "English",
+      "name": "en_US"
+    },
+    {
+      "label": "Español",
+      "name": "es_ES"
+    },
+    {
+      "label": "Français",
+      "name": "fr_FR"
+    },
+    {
+      "label": "עברית",
+      "name": "he_IL"
+    },
+    {
+      "label": "Italiano",
+      "name": "it_IT"
+    },
+    {
+      "label": "日本語",
+      "name": "ja_JP"
+    },
+    {
+      "label": "Polski",
+      "name": "pl_PL"
+    },
+    {
+      "label": "Português (Brasil)",
+      "name": "pt_BR"
+    },
+    {
+      "label": "Русский",
+      "name": "ru_RU"
+    },
+    {
+      "label": "繁體中文",
+      "name": "zh_CHT"
+    },
+    {
+      "label": "简体中文",
+      "name": "zh_CN"
+    }
+  ],
+  "lang": "zh_CN",
+  "fileTree": {
+    "alwaysSelectOpenedFile": false,
+    "openFilesUseCurrentTab": false,
+    "refCreateSaveBox": "",
+    "refCreateSavePath": "",
+    "docCreateSaveBox": "",
+    "docCreateSavePath": "",
+    "maxListCount": 512,
+    "maxOpenTabCount": 8,
+    "allowCreateDeeper": false,
+    "removeDocWithoutConfirm": false,
+    "closeTabsOnStart": false,
+    "useSingleLineSave": true,
+    "sort": 9
+  },
+  "tag": {
+    "sort": 4
+  },
+  "editor": {
+    "allowHTMLBLockScript": false,
+    "fontSize": 16,
+    "fontSizeScrollZoom": false,
+    "fontFamily": "华文中宋",
+    "codeSyntaxHighlightLineNum": false,
+    "codeTabSpaces": 0,
+    "codeLineWrap": false,
+    "codeLigatures": false,
+    "displayBookmarkIcon": true,
+    "displayNetImgMark": true,
+    "generateHistoryInterval": 10,
+    "historyRetentionDays": 30,
+    "emoji": [
+      "1f4c8",
+      "203c-fe0f",
+      "2b55",
+      "2049-fe0f",
+      "1f4f3",
+      "1fa9f",
+      "1f4da",
+      "1f9ee",
+      "1f310",
+      "1f3ac",
+      "1f4ec",
+      "2652",
+      "2611-fe0f",
+      "1f49a",
+      "1f94a",
+      "1f576-fe0f",
+      "1f34b-200d-1f7e9",
+      "1f30a",
+      "1f40b",
+      "1f50e",
+      "1f33b",
+      "1f951",
+      "1f34e",
+      "1f43b-200d-2744-fe0f",
+      "1fa97",
+      "1fad3",
+      "1f9ca",
+      "25b6-fe0f",
+      "2663-fe0f",
+      "1f497",
+      "1f950",
+      "1f308",
+      "2b50",
+      "25aa-fe0f",
+      "1f50b",
+      "kmind/kmind.svg",
+      "1f39f-fe0f",
+      "1f3f4-e0067-e0062-e0065-e006e-e0067-e007f",
+      "1f371",
+      "1f945",
+      "1f38c",
+      "1f347",
+      "1f4af",
+      "1f369",
+      "1f4a5",
+      "1f1e8-1f1e8",
+      "1f45d"
+    ],
+    "virtualBlockRef": false,
+    "virtualBlockRefExclude": "",
+    "virtualBlockRefInclude": "",
+    "blockRefDynamicAnchorTextMaxLen": 96,
+    "plantUMLServePath": "https://www.plantuml.com/plantuml/svg/~1",
+    "fullWidth": true,
+    "katexMacros": "{\"\\\\placeholder\":\"\\\\phantom\",\"\\\\ensuremath\":\"#1\"}",
+    "readOnly": false,
+    "embedBlockBreadcrumb": false,
+    "listLogicalOutdent": false,
+    "listItemDotNumberClickFocus": true,
+    "floatWindowMode": 0,
+    "dynamicLoadBlocks": 192,
+    "justify": true,
+    "rtl": false,
+    "spellcheck": false,
+    "onlySearchForDoc": false,
+    "backlinkExpandCount": 8,
+    "backmentionExpandCount": -1,
+    "backlinkContainChildren": false,
+    "markdown": {
+      "inlineAsterisk": true,
+      "inlineUnderscore": true,
+      "inlineSup": true,
+      "inlineSub": true,
+      "inlineTag": true,
+      "inlineMath": true,
+      "inlineStrikethrough": true,
+      "inlineMark": false
+    }
+  },
+  "export": {
+    "paragraphBeginningSpace": false,
+    "addTitle": false,
+    "blockRefMode": 3,
+    "blockEmbedMode": 0,
+    "blockRefTextLeft": "",
+    "blockRefTextRight": "",
+    "tagOpenMarker": "#",
+    "tagCloseMarker": "#",
+    "fileAnnotationRefMode": 0,
+    "pandocBin": "D:\\工作日志\\temp\\pandoc\\bin\\pandoc.exe",
+    "markdownYFM": false,
+    "inlineMemo": false,
+    "pdfFooter": "%page / %pages",
+    "docxTemplate": "",
+    "pdfWatermarkStr": "",
+    "pdfWatermarkDesc": "",
+    "imageWatermarkStr": "",
+    "imageWatermarkDesc": ""
+  },
+  "graph": {
+    "maxBlocks": 10240,
+    "local": {
+      "dailyNote": false,
+      "type": {
+        "tag": false,
+        "paragraph": false,
+        "heading": false,
+        "math": false,
+        "code": false,
+        "table": false,
+        "list": false,
+        "listItem": false,
+        "blockquote": false,
+        "super": false
+      },
+      "d3": {
+        "nodeSize": 16,
+        "linkWidth": 8,
+        "lineOpacity": 0.36,
+        "centerStrength": 0.015,
+        "collideRadius": 600,
+        "collideStrength": 0.08,
+        "linkDistance": 400,
+        "arrow": true
+      }
+    },
+    "global": {
+      "minRefs": 0,
+      "dailyNote": false,
+      "type": {
+        "tag": false,
+        "paragraph": false,
+        "heading": false,
+        "math": false,
+        "code": false,
+        "table": false,
+        "list": false,
+        "listItem": false,
+        "blockquote": false,
+        "super": false
+      },
+      "d3": {
+        "nodeSize": 16,
+        "linkWidth": 8,
+        "lineOpacity": 0.36,
+        "centerStrength": 0.015,
+        "collideRadius": 600,
+        "collideStrength": 0.08,
+        "linkDistance": 400,
+        "arrow": true
+      }
+    }
+  },
+  "uiLayout": {
+    "bottom": {
+      "data": [],
+      "pin": true
+    },
+    "hideDock": false,
+    "layout": {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [],
+                  "instance": "Wnd"
+                },
+                {
+                  "children": [],
+                  "instance": "Wnd",
+                  "resize": "tb"
+                }
+              ],
+              "direction": "tb",
+              "instance": "Layout",
+              "size": "0px",
+              "type": "left"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "activeTime": "1755400765953",
+                      "children": {
+                        "action": "cb-get-scroll",
+                        "blockId": "20250809185405-ds80ume",
+                        "instance": "Editor",
+                        "mode": "wysiwyg",
+                        "notebookId": "20250426144019-rgrcxml",
+                        "rootId": "20250809185405-ds80ume"
+                      },
+                      "docIcon": "",
+                      "instance": "Tab",
+                      "pin": false,
+                      "title": "相似基础练习"
+                    },
+                    {
+                      "activeTime": "1755400822828",
+                      "children": {
+                        "action": "cb-get-scroll",
+                        "blockId": "20241113165954-l2wamp5",
+                        "instance": "Editor",
+                        "mode": "wysiwyg",
+                        "notebookId": "20250426144019-rgrcxml",
+                        "rootId": "20241113165954-l2wamp5"
+                      },
+                      "docIcon": "",
+                      "instance": "Tab",
+                      "pin": false,
+                      "title": "考点解析"
+                    },
+                    {
+                      "activeTime": "1755418672440",
+                      "children": {
+                        "action": "cb-get-scroll",
+                        "blockId": "20250815174713-9nvypua",
+                        "instance": "Editor",
+                        "mode": "wysiwyg",
+                        "notebookId": "20250426082645-y9ty2qk",
+                        "rootId": "20250815174713-9nvypua"
+                      },
+                      "docIcon": "1fa9f",
+                      "instance": "Tab",
+                      "pin": false,
+                      "title": "反比例函数"
+                    },
+                    {
+                      "active": true,
+                      "activeTime": "1755610741031",
+                      "children": {
+                        "action": "cb-get-scroll",
+                        "blockId": "20250812161924-tw3gsoh",
+                        "instance": "Editor",
+                        "mode": "wysiwyg",
+                        "notebookId": "20250801190447-pwfpkff",
+                        "rootId": "20250812161924-tw3gsoh"
+                      },
+                      "docIcon": "",
+                      "instance": "Tab",
+                      "pin": false,
+                      "title": "任务管理"
+                    },
+                    {
+                      "activeTime": "1755420749923",
+                      "children": {
+                        "action": "cb-get-scroll",
+                        "blockId": "20250728171850-3tqp83x",
+                        "instance": "Editor",
+                        "mode": "wysiwyg",
+                        "notebookId": "20250426082645-y9ty2qk",
+                        "rootId": "20250728171850-3tqp83x"
+                      },
+                      "docIcon": "1f576-fe0f",
+                      "instance": "Tab",
+                      "pin": false,
+                      "title": "反比例函数与实际问题"
+                    },
+                    {
+                      "activeTime": "1755469155412",
+                      "children": {
+                        "action": "cb-get-scroll",
+                        "blockId": "20250728172209-08fc25p",
+                        "instance": "Editor",
+                        "mode": "wysiwyg",
+                        "notebookId": "20250426082645-y9ty2qk",
+                        "rootId": "20250728172209-08fc25p"
+                      },
+                      "docIcon": "",
+                      "instance": "Tab",
+                      "pin": false,
+                      "title": "增减性判断"
+                    },
+                    {
+                      "activeTime": "1755400749801",
+                      "children": {
+                        "action": "cb-get-scroll",
+                        "blockId": "20241024162010-o1s5y36",
+                        "instance": "Editor",
+                        "mode": "wysiwyg",
+                        "notebookId": "20250426144019-rgrcxml",
+                        "rootId": "20241024162010-o1s5y36"
+                      },
+                      "docIcon": "",
+                      "instance": "Tab",
+                      "pin": false,
+                      "title": "矩形"
+                    },
+                    {
+                      "activeTime": "1755400753544",
+                      "children": {
+                        "action": "cb-get-scroll",
+                        "blockId": "20250811204414-uccu7fh",
+                        "instance": "Editor",
+                        "mode": "wysiwyg",
+                        "notebookId": "20250426144019-rgrcxml",
+                        "rootId": "20250811204414-uccu7fh"
+                      },
+                      "docIcon": "",
+                      "instance": "Tab",
+                      "pin": false,
+                      "title": "矩形折叠"
+                    }
+                  ],
+                  "height": "",
+                  "instance": "Wnd",
+                  "width": ""
+                }
+              ],
+              "direction": "lr",
+              "instance": "Layout",
+              "resize": "lr",
+              "size": "auto",
+              "type": "center"
+            },
+            {
+              "children": [
+                {
+                  "children": [],
+                  "instance": "Wnd"
+                },
+                {
+                  "children": [],
+                  "instance": "Wnd",
+                  "resize": "tb"
+                }
+              ],
+              "direction": "tb",
+              "instance": "Layout",
+              "resize": "lr",
+              "size": "0px",
+              "type": "right"
+            }
+          ],
+          "direction": "lr",
+          "instance": "Layout",
+          "size": "auto",
+          "type": "normal"
+        },
+        {
+          "children": [
+            {
+              "children": [],
+              "instance": "Wnd"
+            },
+            {
+              "children": [],
+              "instance": "Wnd",
+              "resize": "lr"
+            }
+          ],
+          "direction": "lr",
+          "instance": "Layout",
+          "resize": "tb",
+          "size": "0px",
+          "type": "bottom"
+        }
+      ],
+      "direction": "tb",
+      "instance": "Layout",
+      "type": "normal"
+    },
+    "left": {
+      "data": [
+        [
+          {
+            "hotkey": "⌥1",
+            "hotkeyLangId": "fileTree",
+            "icon": "iconFiles",
+            "show": false,
+            "size": {
+              "height": 0,
+              "width": 234
+            },
+            "title": "文档树",
+            "type": "file"
+          },
+          {
+            "hotkey": "⌥2",
+            "hotkeyLangId": "outline",
+            "icon": "iconAlignCenter",
+            "show": false,
+            "size": {
+              "height": 0,
+              "width": 232
+            },
+            "title": "大纲",
+            "type": "outline"
+          },
+          {
+            "hotkey": "⌥6",
+            "hotkeyLangId": "inbox",
+            "icon": "iconInbox",
+            "show": false,
+            "size": {
+              "height": 0,
+              "width": 320
+            },
+            "title": "收集箱",
+            "type": "inbox"
+          }
+        ],
+        [
+          {
+            "hotkey": "⌥3",
+            "hotkeyLangId": "bookmark",
+            "icon": "iconBookmark",
+            "show": false,
+            "size": {
+              "height": 0,
+              "width": 232
+            },
+            "title": "书签",
+            "type": "bookmark"
+          },
+          {
+            "hotkey": "⌥4",
+            "hotkeyLangId": "tag",
+            "icon": "iconTags",
+            "show": false,
+            "size": {
+              "height": null,
+              "width": 234
+            },
+            "title": "标签",
+            "type": "tag"
+          },
+          {
+            "hotkey": "",
+            "hotkeyLangId": "",
+            "icon": "iconKmind",
+            "show": false,
+            "size": {
+              "height": 378,
+              "width": 228
+            },
+            "title": "Kmind",
+            "type": "kmind-pluginKmindDock"
+          }
+        ]
+      ],
+      "pin": true
+    },
+    "right": {
+      "data": [
+        [
+          {
+            "hotkey": "⌥8",
+            "hotkeyLangId": "graphView",
+            "icon": "iconGraph",
+            "show": false,
+            "size": {
+              "height": 0,
+              "width": 320
+            },
+            "title": "关系图",
+            "type": "graph"
+          },
+          {
+            "hotkey": "⌥9",
+            "hotkeyLangId": "globalGraph",
+            "icon": "iconGlobalGraph",
+            "show": false,
+            "size": {
+              "height": 0,
+              "width": 320
+            },
+            "title": "全局关系图",
+            "type": "globalGraph"
+          }
+        ],
+        [
+          {
+            "hotkey": "⌥7",
+            "hotkeyLangId": "backlinks",
+            "icon": "iconLink",
+            "show": false,
+            "size": {
+              "height": 0,
+              "width": 320
+            },
+            "title": "反向链接",
+            "type": "backlink"
+          }
+        ]
+      ],
+      "pin": true
+    }
+  },
+  "userData": "d716d5d6812229ac440f08261821941a33f211c9cb19ac18effb76f420a536503e561585fde3fe7103afb036aa20a8d837fea35b8745b879ffbcb6b26e4f3440955164d9f7c3d36dd956c829b1ce85cbe611813008ce0fa01d4d6ab1d0ee59669b3a12df6324f1a43a9a8f5dc511c689efaacd7d65861dd06b2ea939408539b8520f22be59a238f79702588a983fc05428800b94ac71f338292be9609e3e82c8c2cfa636e169577deee99b2c3ebffee52f56b105ce2c393ed5a3096f250beb90cb28d0a24a00565a53ca4b311697bb444b50a9323c5d1cc573067eace124773b94a3cb4ece2cefe8132cbdacc1251980d0abb4997dd6be408b748388782b7135b7ba64db45176d7df2c16e841b456fc8f0a715dfc3402839918414c439f807b19cbed1daac21fa25dc03822bfd80d66b28fd1e4be03bd4d0ea6cb4d51af51d0e0aa81cc15e7a6015b9acb521b2414abb5499f5925cb87135725e57f7a56f8a23ea60609234a80bcefeb58015c1e185265e867de9e1f6ddb9ef5d06f5b263c0c308f59c7977b9c9b3d582df9d53b51053a1c02a217b50eb6081d6707ba39449349b538ea26879067b4eeaa0a9392bfebc41b73ffa74c45a997bcd7487fe1f911370caf401adb8a4fa8db1996bcdd5b465cfa97fe963ed6044fea30f0206d32a07a24908aa13fe29f04e59127eb04b4ecf059387fffb698c9163c8169031beea159ca2720ac12c187f21e54e3bd36e8a0d499c10bcc972584ea7cfe577c23c21a210874319927d998844e5900b747e50942897975395a0d2d6ee28be4b5bc85dbc1fd94ba0be03c9aaa32e35fd172f55ab219879624e4a4c660503b15df6636e89009244e3dc792d79aafe11bdda20debb290792f02267d65edcc5b37e34ca1a6e464b91486a9139532e53a662ccf5ab66f062b959783842009c1c89640d89cb9910cd27f6d41620b655290943f9a561bf0e3f0026f7845478a187d5589ec18169fe8eb8f1ddbe944fe751b60e2ff85230f689714d0b65d5463ee1b79f8d87b78c0f1e411dfc9f3b4e752cbd34ffa816d6c0c767e653396093e030ba9930e29061cfd9f2c055bc45de2f02bc696b9b1455b814dd3b12757d8e462fff438ffbd3abdbbe2033c75fc8de3458b1f466b6e23fa1f7a7ebee0bb1e41bd436e3e3ee247d0178a5d95004be5bf19fb34e3a1dddda5b90688a1a82e0cf015f25f7e4b41991f5c4b0d6d0f5fbda33905deba71245737096115de4b68e4f69c9c47f28424bd1a71e2105d2af8a690d91334ede01eddd2800f268027cec1fbaf00eac7e0d618a887010be422cee27eb13894426619546e7046bec3b560df08861d4f5448b1212cac4541a5755fb151a7ba628df66c4881d5ac8d66d9857ac80fa56fb8227c374d5d3dc0dae039a560d81ab57fd37b9b8bd857400edb23a6f0741541c9819e5bf04795042405cfbfb2f83963f1dbef281efc9b32d96eab39e57c646213e099b9c162e246c8c26e46edf2dc0f68c7ceb09ebdecdf754019ce658b0611abab40e988bd9722246d59782c2ba1e5da43e48885ad33269254a53bed3d6302362539663b98f7b484bb1e6854c3ee5c09b2c7a1b0921196aae7af88dc802a8c444fb76fba9374065e09f438b5f58cc061d368a14281bbf2c029c2294ddeb15f76500c2156197edce06634b725d0bbc34a61b5bb9e86f80de9d579024bef9a48597a44bc660fa623c1599809ef2a38fa2b7a188ec32a43e0d2c7ab749d99d446050cba5ecf3fd3486f38f81d1a54c368d2fb986f3a43d0417819529ddd85a760831813c113349d84103ce343b7a0b88c5f1d1a86f30ba664b3c4615be93a4ef947dd02c2762d1427000dedf3f22088f77f79fc27718bc7ede14ceded0de648d80920ff6d259aa7d0a4e175659ba3b55d69ec3be421b9ec777935af680613c9e623b834048c53844804c78c1e4e487f0992fb50c79aebf9005ad3555e5b94b48225c7182384aa547bf5924c1702b1fafbcee05e68e7f0913030bd14fe45133888b3f9f9f8c3392361e9ec15ea9d8f8ea74e6f5e9e7f6d3267c56305f2d45c8b2f7246cee50a847cb0d81cec3099be533c66c33ca53f91c6d9f79ae04c33f3752a44b7813db5022db23a79a0ca10b2cbc1fc104308241fdfae90e73bd4135fcca65e632f4fbee2905c2ea33e02170dbf1ea5e08b21afcb19a1ef87cbc8a91742905d5377b37cb850c5798a90f4833ca7a38c15a188fa10ea31bdd9f09b536524c41bdbf3cfbbbf7a33f957ac9fc64b5c79e0851a9a43eb1b47cd7b504d2c75f48dd42ce57eb2351fb26d381c605805d5b5c5d8578508de069120c763f275767c659bcd3865739b53d5d4821bfd6b18e1f035c838ba7edb89887dbbf945aabfdb7da8539e2f377a2ad38053d559bc802c325b698057ca88578810034fe1cb019337292e99f50ce8006f3c7ba52dc7f4b1759f23c4460a65e23be99d43f990512947f07c88c7ee6613e63b4fe66b486c42e7582eccc21d1ea64e37f5195a3fbc0231d94895c5b769e71f5dc915561d50c8601ddc014813144f39524991807105225cbf5271197e165293f8adc3b8db49faeaaea017766e12e96f1b8bcbc688aa8e3866f0dd30582383b8c0b7c7c19acc4805b62f552bfd692d0059a4f0906efeeb34de125847514a478147853722519fed0dbbf9296afc6d82ceb040a4687e2e10e4e867ef0a9f93f126479432d1364cab12be99f977e6f706351d4f3dde4ef0951af9f2d7fe438c077804c76fb9a585e9ace03f87db2b46bc29d420ec1ea5063e2d47c9661901614577957bbfa1f283dc4faf2411fd74a9341a1a92daa8e1f4f406a292d073b3790bdaff984fc599c99bf58fd98b2ba523f450f6d9faec79d972b5ec28e3d37082604809f5023452ab905dda1f3ca2341ee1b4e97f815fe6d97bc2069b9a7542256b5efb301cf71b7d86688269db9fae9df4adb5215fbf32b15ed93774584a2bd0af6137f5d5ced762963f9a7116f7b48ac1ddf5614adadd1ccb8b3e4e9e6e50159ed6f2db2acb131c2ab5a3e02fde62fcfd4a0b9e4cd47b2012cd79a3d468d2fe62583da5c8d0cee076727a01b2301cd7f637be46291de9cd1a916de2a3d6e70075984fece0787f406c17798f9a0f551838f888666dff9eff5a86f5aa32382c15fefb95d3c159c8ba1da71cf1e2820c892637b62a2395f325bfeb14e3ce7c1ab9b08a2db9555192ecdf57abebccc6062a4337bcb8941af773d2becf89039a5",
+  "account": {
+    "displayTitle": true,
+    "displayVIP": true
+  },
+  "readonly": false,
+  "localIPs": [
+    "127.0.0.1",
+    "169.254.132.237",
+    "169.254.242.253",
+    "169.254.33.111",
+    "169.254.54.190",
+    "169.254.133.124",
+    "[::1]",
+    "[fe80::208e:270f:f0b:d02a]",
+    "[fe80::192a:5a34:eb0c:4d11]",
+    "[fe80::d61b:2e3e:5eb8:e6ec]",
+    "[fe80::b738:b789:a0f9:7821]",
+    "[fe80::3186:fec6:40b1:2f93]"
+  ],
+  "accessAuthCode": "",
+  "system": {
+    "id": "65d4552d-359b-4897-b48b-85ca6551c99a",
+    "name": "DESKTOP-REJ7OTT",
+    "kernelVersion": "3.2.1",
+    "os": "windows",
+    "osPlatform": "Microsoft Windows 11 Home China",
+    "container": "std",
+    "isMicrosoftStore": false,
+    "isInsider": false,
+    "homeDir": "C:\\Users\\x7",
+    "workspaceDir": "D:\\工作日志",
+    "appDir": "D:\\API\\SiYuan\\resources",
+    "confDir": "D:\\工作日志\\conf",
+    "dataDir": "D:\\工作日志\\data",
+    "networkServe": false,
+    "networkProxy": {
+      "scheme": "",
+      "host": "",
+      "port": ""
+    },
+    "downloadInstallPkg": true,
+    "autoLaunch2": 0,
+    "lockScreenMode": 0,
+    "disabledFeatures": [],
+    "microsoftDefenderExcluded": true
+  },
+  "keymap": {
+    "editor": {
+      "general": {
+        "ai": {
+          "custom": "",
+          "default": ""
+        },
+        "aiWriting": {
+          "custom": "",
+          "default": ""
+        },
+        "alignCenter": {
+          "custom": "⌥C",
+          "default": "⌥C"
+        },
+        "alignLeft": {
+          "custom": "⌥L",
+          "default": "⌥L"
+        },
+        "alignRight": {
+          "custom": "⌥R",
+          "default": "⌥R"
+        },
+        "attr": {
+          "custom": "⌥⌘A",
+          "default": "⌥⌘A"
+        },
+        "backlinks": {
+          "custom": "⌥B",
+          "default": "⌥B"
+        },
+        "collapse": {
+          "custom": "⌘↑",
+          "default": "⌘↑"
+        },
+        "copyBlockEmbed": {
+          "custom": "⇧⌘E",
+          "default": "⇧⌘E"
+        },
+        "copyBlockRef": {
+          "custom": "⇧⌘C",
+          "default": "⇧⌘C"
+        },
+        "copyHPath": {
+          "custom": "⇧⌘P",
+          "default": "⇧⌘P"
+        },
+        "copyID": {
+          "custom": "",
+          "default": ""
+        },
+        "copyPlainText": {
+          "custom": "",
+          "default": ""
+        },
+        "copyProtocol": {
+          "custom": "⇧⌘H",
+          "default": "⇧⌘H"
+        },
+        "copyProtocolInMd": {
+          "custom": "",
+          "default": ""
+        },
+        "copyText": {
+          "custom": "",
+          "default": ""
+        },
+        "duplicate": {
+          "custom": "⌘D",
+          "default": "⌘D"
+        },
+        "duplicateCompletely": {
+          "custom": "",
+          "default": ""
+        },
+        "exitFocus": {
+          "custom": "",
+          "default": ""
+        },
+        "expand": {
+          "custom": "⌘↓",
+          "default": "⌘↓"
+        },
+        "expandDown": {
+          "custom": "⌥⇧↓",
+          "default": "⌥⇧↓"
+        },
+        "expandUp": {
+          "custom": "⌥⇧↑",
+          "default": "⌥⇧↑"
+        },
+        "fullscreen": {
+          "custom": "⌥Y",
+          "default": "⌥Y"
+        },
+        "graphView": {
+          "custom": "⌥G",
+          "default": "⌥G"
+        },
+        "hLayout": {
+          "custom": "",
+          "default": ""
+        },
+        "insertAfter": {
+          "custom": "⇧⌘A",
+          "default": "⇧⌘A"
+        },
+        "insertBefore": {
+          "custom": "⇧⌘B",
+          "default": "⇧⌘B"
+        },
+        "insertBottom": {
+          "custom": "⌥⌘.",
+          "default": "⌥⌘."
+        },
+        "insertRight": {
+          "custom": "⌥.",
+          "default": "⌥."
+        },
+        "jumpToParent": {
+          "custom": "⇧⌘J",
+          "default": "⇧⌘J"
+        },
+        "jumpToParentNext": {
+          "custom": "⇧⌘N",
+          "default": "⇧⌘N"
+        },
+        "jumpToParentPrev": {
+          "custom": "⇧⌘M",
+          "default": "⇧⌘M"
+        },
+        "ltr": {
+          "custom": "",
+          "default": ""
+        },
+        "moveToDown": {
+          "custom": "⇧⌘↓",
+          "default": "⇧⌘↓"
+        },
+        "moveToUp": {
+          "custom": "⇧⌘↑",
+          "default": "⇧⌘↑"
+        },
+        "netAssets2LocalAssets": {
+          "custom": "",
+          "default": ""
+        },
+        "netImg2LocalAsset": {
+          "custom": "",
+          "default": ""
+        },
+        "newContentFile": {
+          "custom": "F4",
+          "default": "F4"
+        },
+        "newNameFile": {
+          "custom": "F3",
+          "default": "F3"
+        },
+        "newNameSettingFile": {
+          "custom": "⌘F3",
+          "default": "⌘F3"
+        },
+        "openBy": {
+          "custom": "⌥,",
+          "default": "⌥,"
+        },
+        "openInNewTab": {
+          "custom": "",
+          "default": ""
+        },
+        "optimizeTypography": {
+          "custom": "",
+          "default": ""
+        },
+        "outline": {
+          "custom": "⌥O",
+          "default": "⌥O"
+        },
+        "preview": {
+          "custom": "⌥⌘9",
+          "default": "⌥⌘9"
+        },
+        "quickMakeCard": {
+          "custom": "⌥⌘F",
+          "default": "⌥⌘F"
+        },
+        "redo": {
+          "custom": "⌘Y",
+          "default": "⌘Y"
+        },
+        "refPopover": {
+          "custom": "",
+          "default": ""
+        },
+        "refTab": {
+          "custom": "⇧⌘.",
+          "default": "⇧⌘."
+        },
+        "refresh": {
+          "custom": "F5",
+          "default": "F5"
+        },
+        "rename": {
+          "custom": "F2",
+          "default": "F2"
+        },
+        "rtl": {
+          "custom": "",
+          "default": ""
+        },
+        "showInFolder": {
+          "custom": "⌥A",
+          "default": "⌥A"
+        },
+        "spaceRepetition": {
+          "custom": "⌥F",
+          "default": "⌥F"
+        },
+        "switchAdjust": {
+          "custom": "",
+          "default": ""
+        },
+        "switchReadonly": {
+          "custom": "",
+          "default": ""
+        },
+        "undo": {
+          "custom": "⌘Z",
+          "default": "⌘Z"
+        },
+        "vLayout": {
+          "custom": "",
+          "default": ""
+        },
+        "wysiwyg": {
+          "custom": "⌥⌘7",
+          "default": "⌥⌘7"
+        }
+      },
+      "heading": {
+        "heading1": {
+          "custom": "⌥⌘1",
+          "default": "⌥⌘1"
+        },
+        "heading2": {
+          "custom": "⌥⌘2",
+          "default": "⌥⌘2"
+        },
+        "heading3": {
+          "custom": "⌥⌘3",
+          "default": "⌥⌘3"
+        },
+        "heading4": {
+          "custom": "⌥⌘4",
+          "default": "⌥⌘4"
+        },
+        "heading5": {
+          "custom": "⌥⌘5",
+          "default": "⌥⌘5"
+        },
+        "heading6": {
+          "custom": "⌥⌘6",
+          "default": "⌥⌘6"
+        },
+        "paragraph": {
+          "custom": "⌥⌘0",
+          "default": "⌥⌘0"
+        }
+      },
+      "insert": {
+        "appearance": {
+          "custom": "⌥⌘X",
+          "default": "⌥⌘X"
+        },
+        "bold": {
+          "custom": "⌘B",
+          "default": "⌘B"
+        },
+        "check": {
+          "custom": "⌘L",
+          "default": "⌘L"
+        },
+        "clearInline": {
+          "custom": "⌘\\",
+          "default": "⌘\\"
+        },
+        "code": {
+          "custom": "⇧⌘K",
+          "default": "⇧⌘K"
+        },
+        "inline-code": {
+          "custom": "⌘G",
+          "default": "⌘G"
+        },
+        "inline-math": {
+          "custom": "⌘M",
+          "default": "⌘M"
+        },
+        "italic": {
+          "custom": "⌘I",
+          "default": "⌘I"
+        },
+        "kbd": {
+          "custom": "⌘'",
+          "default": "⌘'"
+        },
+        "lastUsed": {
+          "custom": "⌥X",
+          "default": "⌥X"
+        },
+        "link": {
+          "custom": "⌘K",
+          "default": "⌘K"
+        },
+        "list": {
+          "custom": "",
+          "default": ""
+        },
+        "mark": {
+          "custom": "⌥D",
+          "default": "⌥D"
+        },
+        "memo": {
+          "custom": "⌥⌘M",
+          "default": "⌥⌘M"
+        },
+        "ordered-list": {
+          "custom": "",
+          "default": ""
+        },
+        "quote": {
+          "custom": "",
+          "default": ""
+        },
+        "ref": {
+          "custom": "⌥[",
+          "default": "⌥["
+        },
+        "strike": {
+          "custom": "⇧⌘S",
+          "default": "⇧⌘S"
+        },
+        "sub": {
+          "custom": "⌘J",
+          "default": "⌘J"
+        },
+        "sup": {
+          "custom": "⌘H",
+          "default": "⌘H"
+        },
+        "table": {
+          "custom": "⌘O",
+          "default": "⌘O"
+        },
+        "tag": {
+          "custom": "⌘T",
+          "default": "⌘T"
+        },
+        "underline": {
+          "custom": "⌘U",
+          "default": "⌘U"
+        }
+      },
+      "list": {
+        "checkToggle": {
+          "custom": "⌘↩",
+          "default": "⌘↩"
+        },
+        "indent": {
+          "custom": "⇥",
+          "default": "⇥"
+        },
+        "outdent": {
+          "custom": "⇧⇥",
+          "default": "⇧⇥"
+        }
+      },
+      "table": {
+        "delete-column": {
+          "custom": "⇧⌘-",
+          "default": "⇧⌘-"
+        },
+        "delete-row": {
+          "custom": "⌘-",
+          "default": "⌘-"
+        },
+        "insertColumnLeft": {
+          "custom": "⇧⌘L",
+          "default": "⇧⌘L"
+        },
+        "insertColumnRight": {
+          "custom": "⇧⌘R",
+          "default": "⇧⌘R"
+        },
+        "insertRowAbove": {
+          "custom": "⇧⌘T",
+          "default": "⇧⌘T"
+        },
+        "insertRowBelow": {
+          "custom": "⇧⌘D",
+          "default": "⇧⌘D"
+        },
+        "moveToDown": {
+          "custom": "⌥⌘B",
+          "default": "⌥⌘B"
+        },
+        "moveToLeft": {
+          "custom": "⌥⌘L",
+          "default": "⌥⌘L"
+        },
+        "moveToRight": {
+          "custom": "⌥⌘R",
+          "default": "⌥⌘R"
+        },
+        "moveToUp": {
+          "custom": "⌥⌘T",
+          "default": "⌥⌘T"
+        }
+      }
+    },
+    "general": {
+      "addToDatabase": {
+        "custom": "",
+        "default": ""
+      },
+      "backlinks": {
+        "custom": "⌥7",
+        "default": "⌥7"
+      },
+      "bookmark": {
+        "custom": "⌥3",
+        "default": "⌥3"
+      },
+      "closeAll": {
+        "custom": "",
+        "default": ""
+      },
+      "closeLeft": {
+        "custom": "",
+        "default": ""
+      },
+      "closeOthers": {
+        "custom": "",
+        "default": ""
+      },
+      "closeRight": {
+        "custom": "",
+        "default": ""
+      },
+      "closeTab": {
+        "custom": "⌘W",
+        "default": "⌘W"
+      },
+      "closeUnmodified": {
+        "custom": "",
+        "default": ""
+      },
+      "commandPanel": {
+        "custom": "⌥⇧P",
+        "default": "⌥⇧P"
+      },
+      "config": {
+        "custom": "⌥P",
+        "default": "⌥P"
+      },
+      "dailyNote": {
+        "custom": "⌥5",
+        "default": "⌥5"
+      },
+      "dataHistory": {
+        "custom": "⌥H",
+        "default": "⌥H"
+      },
+      "editReadonly": {
+        "custom": "⇧⌘G",
+        "default": "⇧⌘G"
+      },
+      "enter": {
+        "custom": "⌥→",
+        "default": "⌥→"
+      },
+      "enterBack": {
+        "custom": "⌥←",
+        "default": "⌥←"
+      },
+      "fileTree": {
+        "custom": "⌥1",
+        "default": "⌥1"
+      },
+      "globalGraph": {
+        "custom": "⌥9",
+        "default": "⌥9"
+      },
+      "globalSearch": {
+        "custom": "⌘P",
+        "default": "⌘P"
+      },
+      "goBack": {
+        "custom": "⌘[",
+        "default": "⌘["
+      },
+      "goForward": {
+        "custom": "⌘]",
+        "default": "⌘]"
+      },
+      "goToEditTabNext": {
+        "custom": "⌃⇥",
+        "default": "⌃⇥"
+      },
+      "goToEditTabPrev": {
+        "custom": "⌃⇧⇥",
+        "default": "⌃⇧⇥"
+      },
+      "goToTab1": {
+        "custom": "⌘1",
+        "default": "⌘1"
+      },
+      "goToTab2": {
+        "custom": "⌘2",
+        "default": "⌘2"
+      },
+      "goToTab3": {
+        "custom": "⌘3",
+        "default": "⌘3"
+      },
+      "goToTab4": {
+        "custom": "⌘4",
+        "default": "⌘4"
+      },
+      "goToTab5": {
+        "custom": "⌘5",
+        "default": "⌘5"
+      },
+      "goToTab6": {
+        "custom": "⌘6",
+        "default": "⌘6"
+      },
+      "goToTab7": {
+        "custom": "⌘7",
+        "default": "⌘7"
+      },
+      "goToTab8": {
+        "custom": "⌘8",
+        "default": "⌘8"
+      },
+      "goToTab9": {
+        "custom": "⌘9",
+        "default": "⌘9"
+      },
+      "goToTabNext": {
+        "custom": "⇧⌘]",
+        "default": "⇧⌘]"
+      },
+      "goToTabPrev": {
+        "custom": "⇧⌘[",
+        "default": "⇧⌘["
+      },
+      "graphView": {
+        "custom": "⌥8",
+        "default": "⌥8"
+      },
+      "inbox": {
+        "custom": "⌥6",
+        "default": "⌥6"
+      },
+      "lockScreen": {
+        "custom": "⌥N",
+        "default": "⌥N"
+      },
+      "mainMenu": {
+        "custom": "⌥\\",
+        "default": "⌥\\"
+      },
+      "move": {
+        "custom": "",
+        "default": ""
+      },
+      "newFile": {
+        "custom": "⌘N",
+        "default": "⌘N"
+      },
+      "outline": {
+        "custom": "⌥2",
+        "default": "⌥2"
+      },
+      "recentDocs": {
+        "custom": "⌘E",
+        "default": "⌘E"
+      },
+      "replace": {
+        "custom": "⌘R",
+        "default": "⌘R"
+      },
+      "riffCard": {
+        "custom": "⌥0",
+        "default": "⌥0"
+      },
+      "search": {
+        "custom": "⌘F",
+        "default": "⌘F"
+      },
+      "selectOpen1": {
+        "custom": "",
+        "default": ""
+      },
+      "splitLR": {
+        "custom": "",
+        "default": ""
+      },
+      "splitMoveB": {
+        "custom": "",
+        "default": ""
+      },
+      "splitMoveR": {
+        "custom": "",
+        "default": ""
+      },
+      "splitTB": {
+        "custom": "",
+        "default": ""
+      },
+      "stickSearch": {
+        "custom": "⇧⌘F",
+        "default": "⇧⌘F"
+      },
+      "syncNow": {
+        "custom": "F9",
+        "default": "F9"
+      },
+      "tabToWindow": {
+        "custom": "",
+        "default": ""
+      },
+      "tag": {
+        "custom": "⌥4",
+        "default": "⌥4"
+      },
+      "toggleDock": {
+        "custom": "",
+        "default": ""
+      },
+      "toggleWin": {
+        "custom": "⌥M",
+        "default": "⌥M"
+      },
+      "unsplit": {
+        "custom": "",
+        "default": ""
+      },
+      "unsplitAll": {
+        "custom": "",
+        "default": ""
+      }
+    },
+    "plugin": {
+      "siyuan-drawio-plugin": {
+        "openDrawio": {
+          "custom": "⇧⌘d",
+          "default": "⇧⌘d"
+        }
+      }
+    }
+  },
+  "sync": {
+    "cloudName": "main",
+    "enabled": false,
+    "perception": false,
+    "mode": 1,
+    "interval": 30,
+    "synced": 0,
+    "stat": "",
+    "generateConflictDoc": false,
+    "provider": 0,
+    "s3": {
+      "endpoint": "",
+      "accessKey": "",
+      "secretKey": "",
+      "bucket": "",
+      "region": "",
+      "pathStyle": false,
+      "skipTlsVerify": true,
+      "timeout": 60,
+      "concurrentReqs": 8
+    },
+    "webdav": {
+      "endpoint": "",
+      "username": "",
+      "password": "",
+      "skipTlsVerify": true,
+      "timeout": 60,
+      "concurrentReqs": 1
+    },
+    "local": {
+      "endpoint": "",
+      "timeout": 60,
+      "concurrentReqs": 16
+    }
+  },
+  "search": {
+    "document": true,
+    "heading": true,
+    "list": false,
+    "listItem": false,
+    "codeBlock": true,
+    "mathBlock": true,
+    "table": true,
+    "blockquote": false,
+    "superBlock": false,
+    "paragraph": true,
+    "htmlBlock": true,
+    "embedBlock": false,
+    "databaseBlock": true,
+    "audioBlock": false,
+    "videoBlock": false,
+    "iframeBlock": false,
+    "widgetBlock": false,
+    "limit": 64,
+    "caseSensitive": false,
+    "name": true,
+    "alias": true,
+    "memo": true,
+    "ial": false,
+    "indexAssetPath": true,
+    "backlinkMentionName": true,
+    "backlinkMentionAlias": false,
+    "backlinkMentionAnchor": true,
+    "backlinkMentionDoc": true,
+    "backlinkMentionKeywordsLimit": 512,
+    "virtualRefName": true,
+    "virtualRefAlias": false,
+    "virtualRefAnchor": true,
+    "virtualRefDoc": true
+  },
+  "flashcard": {
+    "newCardLimit": 20,
+    "reviewCardLimit": 200,
+    "mark": true,
+    "list": true,
+    "superBlock": true,
+    "heading": true,
+    "deck": false,
+    "reviewMode": 0,
+    "requestRetention": 0.9,
+    "maximumInterval": 36500,
+    "weights": "0.42, 1.19, 3.04, 15.24, 7.14, 0.65, 1.00, 0.07, 1.66, 0.17, 1.12, 2.02, 0.09, 0.30, 2.12, 0.25, 2.95, 0.49, 0.65"
+  },
+  "ai": {
+    "openAI": {
+      "apiKey": "",
+      "apiTimeout": 30,
+      "apiProxy": "",
+      "apiModel": "gpt-3.5-turbo",
+      "apiMaxTokens": 0,
+      "apiTemperature": 1,
+      "apiMaxContexts": 7,
+      "apiBaseURL": "https://api.openai.com/v1",
+      "apiUserAgent": "SiYuan/3.2.1 std/windows",
+      "apiProvider": "OpenAI",
+      "apiVersion": ""
+    }
+  },
+  "bazaar": {
+    "trust": true,
+    "petalDisabled": false
+  },
+  "stat": {
+    "treeCount": 197,
+    "cTreeCount": 500,
+    "blockCount": 6027,
+    "cBlockCount": 10000,
+    "dataSize": 321578324,
+    "cDataSize": 419430400,
+    "assetsSize": 200785057,
+    "cAssetsSize": 209715200
+  },
+  "api": {
+    "token": "n4wm0orn9all0rpw"
+  },
+  "repo": {
+    "key": null,
+    "syncIndexTiming": 12000,
+    "indexRetentionDays": 180,
+    "retentionIndexesDaily": 2
+  },
+  "publish": {
+    "enable": false,
+    "port": 6808,
+    "auth": {
+      "enable": true,
+      "accounts": []
+    }
+  },
+  "openHelp": false,
+  "showChangelog": false,
+  "cloudRegion": 0,
+  "snippet": {
+    "enabledCSS": true,
+    "enabledJS": true
+  },
+  "dataIndexState": 0
+}

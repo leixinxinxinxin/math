@@ -1,0 +1,8 @@
+/* 全局字体设置 */
+body, .b3-typography, .protyle-wysiwyg {
+    font-family: "LXGW WenKai", "Microsoft YaHei", sans-serif !important;
+}
+/* 代码块字体 */
+code, .b3-typography code, .protyle-wysiwyg code {
+    font-family: "JetBrains Mono", "Consolas", monospace !important;
+}
